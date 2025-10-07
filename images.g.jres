@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAD//////////y8iIiIiIiL/L6qqqqqqKv8vqqqqqqoq/y+qqqqqqir/L6qqqqqqKv8vqqqqqqoq/y+qqqqqqir/L6qqqqqqKv8vqqqqqqoq/y+qqqqqqir/L6qqqqqqKv8vqqqqqqoq/y+qqqqqqir/LyIiIiIiIv///////////w==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "image2": {
+        "data": "hwQQABAAAAD//////////y8iIiIiIiL/L6qqqqqqKv8vqqqqqqoq/y+qqqqqqir/L6qqqqqqKv8vqqqqqqoq/y+qqqqqqir/L6qqqqqqKv8vqqqqqqoq/y+qqqqqqir/L6qqqqqqKv8vqqqqqqoq/y+qqqqqqir/LyIiIiIiIv///////////w==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage0"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
